@@ -23,7 +23,7 @@ jobs:
           gradle-version: "8.11.1"
 
       - name: Build debug APK
-        working-directory: PowderFBManager
+        working-directory: .
         run: gradle assembleDebug --no-daemon
 
       - uses: actions/upload-artifact@v4
